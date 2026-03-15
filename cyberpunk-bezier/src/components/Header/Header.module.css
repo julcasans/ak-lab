@@ -1,0 +1,88 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  border-bottom: 1px solid rgba(0, 245, 255, 0.2);
+  background: rgba(10, 10, 15, 0.98);
+  position: relative;
+  flex-wrap: wrap;
+  z-index: 10;
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 180px;
+}
+
+.titleText {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 900;
+  color: var(--neon-cyan);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-shadow: var(--glow-cyan);
+  line-height: 1;
+}
+
+.subtitle {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  color: var(--text-secondary);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.valueDisplay {
+  display: flex;
+  align-items: baseline;
+  gap: 0.2rem;
+  flex: 1;
+  min-width: 260px;
+}
+
+.valueLabel {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.value {
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  color: var(--neon-yellow);
+  text-shadow: 0 0 8px rgba(255, 255, 0, 0.6);
+  letter-spacing: 0.04em;
+}
+
+.copyControls {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.toast {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 10, 20, 0.9);
+  border: 1px solid var(--neon-cyan);
+  padding: 0.45rem 1.4rem;
+  border-radius: 3px;
+  box-shadow: var(--glow-cyan);
+  z-index: 1001;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--neon-cyan);
+  letter-spacing: 0.1em;
+  animation: toast-in 0.2s ease-out forwards;
+  white-space: nowrap;
+}
+
+.toastOut {
+  animation: toast-out 0.3s ease-in forwards;
+}

@@ -1,0 +1,74 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  height: 100%;
+}
+
+.labelRow {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  padding: 0 0.25rem;
+}
+
+.handleLabel {
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+.coords {
+  color: var(--text-secondary);
+}
+
+.canvasWrapper {
+  flex: 1;
+  min-height: 300px;
+  position: relative;
+}
+
+.canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: 3px;
+  outline: none;
+}
+
+.handleButtons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.handleBtn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.handleBtn:focus-visible {
+  outline: 2px solid var(--handle-color, var(--neon-cyan));
+  outline-offset: 2px;
+  border-color: var(--handle-color, var(--neon-cyan));
+  background: rgba(0, 245, 255, 0.05);
+}
+
+.handleBtnLabel {
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+.handleBtnCoords {
+  color: var(--text-secondary);
+}

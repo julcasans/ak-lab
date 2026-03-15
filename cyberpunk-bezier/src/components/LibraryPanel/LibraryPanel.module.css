@@ -1,0 +1,154 @@
+.panel {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.heading {
+  font-family: var(--font-heading);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--neon-magenta);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  text-shadow: var(--glow-magenta);
+}
+
+.saveRow {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.nameInput {
+  flex: 1;
+  background: rgba(0, 245, 255, 0.04);
+  border: 1px solid rgba(0, 245, 255, 0.25);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  padding: 0.35rem 0.55rem;
+  border-radius: 2px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.nameInput:focus {
+  border-color: var(--neon-cyan);
+  box-shadow: 0 0 5px rgba(0, 245, 255, 0.25);
+}
+
+.nameInput::placeholder {
+  color: var(--text-secondary);
+  opacity: 0.7;
+}
+
+.error {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--neon-magenta);
+}
+
+.ioRow {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.sectionLabel {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  border-bottom: 1px solid rgba(0, 245, 255, 0.1);
+  padding-bottom: 0.2rem;
+  margin-bottom: 0.25rem;
+}
+
+.curveList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  max-height: 260px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 245, 255, 0.3) transparent;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.15rem;
+  border-radius: 2px;
+  transition: background 0.1s;
+  border-left: 2px solid transparent;
+}
+
+.row:hover {
+  background: rgba(0, 245, 255, 0.04);
+}
+
+.compareActive {
+  background: rgba(255, 0, 255, 0.06);
+  border-left-color: var(--neon-magenta);
+}
+
+.applyBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  flex: 1;
+  padding: 0.2rem 0.3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.08rem;
+  min-width: 0;
+}
+
+.curveName {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-primary);
+  transition: color 0.12s;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.applyBtn:hover .curveName {
+  color: var(--neon-cyan);
+}
+
+.curveVals {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rowActions {
+  display: flex;
+  gap: 0.2rem;
+  flex-shrink: 0;
+}
+
+.renameInput {
+  background: rgba(0, 245, 255, 0.08);
+  border: 1px solid var(--neon-cyan);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  padding: 0.1rem 0.3rem;
+  outline: none;
+  width: 100%;
+  border-radius: 2px;
+}
